@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+datasets
+matplotlib
+jupyter
+notebook
+transformers
+torch
