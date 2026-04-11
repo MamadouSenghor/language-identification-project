@@ -1,10 +1,28 @@
+# Données brutes
 data/raw/*
 !data/raw/.gitkeep
 
-.ipynb_checkpoints
+# Modèles entraînés (trop lourds pour GitHub — sauvegarder sur Drive)
+models/mbert_finetuned/
+models/checkpoints/
+*.zip
+*.bin
+*.safetensors
+*.pt
+*.pth
 
+# Outputs générés
+outputs/
 
-venv/
+# Python
 __pycache__/
-.ipynb_checkpoints
-data/raw/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
