@@ -10,7 +10,9 @@ def load_test_data(test_path=TEST_PATH):
 
     required_cols = {"text", "label"}
     if not required_cols.issubset(test_df.columns):
-        raise ValueError("Le fichier test doit contenir les colonnes 'text' et 'label'.")
+        raise ValueError(
+            "Le fichier test doit contenir les colonnes 'text' et 'label'."
+        )
 
     X_test = test_df["text"].astype(str)
     y_test = test_df["label"].astype(str)
@@ -40,7 +42,7 @@ def evaluate_model(model, X_test, y_test, show_confusion_matrix=True):
         "accuracy": accuracy,
         "classification_report": report,
         "confusion_matrix": cm_df,
-        "y_pred": y_pred
+        "y_pred": y_pred,
     }
 
 
@@ -69,9 +71,16 @@ def main(model):
         "hello how are you",
         "hola amigo como estas",
         "guten morgen wie geht es dir",
-        "merci bro see u demain"
+        "merci bro see u demain",
     ]
 
     example_predictions = predict_examples(model, examples)
 
     return results, example_predictions
+
+
+if __name__ == "__main__":
+    from models.baseline_ngram import NgramLanguageIdentifier
+
+    model = NgramLanguageIdentifier()
+    main(model)

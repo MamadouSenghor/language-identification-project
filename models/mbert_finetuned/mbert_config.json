@@ -1,0 +1,17 @@
+{
+  "label2id": {
+    "deu": 0,
+    "eng": 1,
+    "fra": 2,
+    "spa": 3
+  },
+  "id2label": {
+    "0": "deu",
+    "1": "eng",
+    "2": "fra",
+    "3": "spa"
+  },
+  "max_length": 128,
+  "batch_size": 32,
+  "num_labels": 4
+}

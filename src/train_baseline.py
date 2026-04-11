@@ -19,7 +19,9 @@ def load_train_data(train_path=TRAIN_PATH):
 
     required_cols = {"text", "label"}
     if not required_cols.issubset(train_df.columns):
-        raise ValueError("Le fichier train doit contenir les colonnes 'text' et 'label'.")
+        raise ValueError(
+            "Le fichier train doit contenir les colonnes 'text' et 'label'."
+        )
 
     X = train_df["text"].astype(str)
     y = train_df["label"].astype(str)
@@ -29,19 +31,12 @@ def load_train_data(train_path=TRAIN_PATH):
 
 def split_train_validation(X, y, test_size=0.2, random_state=42):
     return train_test_split(
-        X,
-        y,
-        test_size=test_size,
-        random_state=random_state,
-        stratify=y
+        X, y, test_size=test_size, random_state=random_state, stratify=y
     )
 
 
 def train_model(X_train, y_train, ngram_range=(3, 5), max_iter=1000):
-    model = NgramLanguageIdentifier(
-        ngram_range=ngram_range,
-        max_iter=max_iter
-    )
+    model = NgramLanguageIdentifier(ngram_range=ngram_range, max_iter=max_iter)
     model.train(X_train, y_train)
     return model
 
@@ -63,7 +58,7 @@ def evaluate_train_validation(model, X_train, y_train, X_val, y_val):
         "train_accuracy": train_acc,
         "validation_accuracy": val_acc,
         "y_train_pred": y_train_pred,
-        "y_val_pred": y_val_pred
+        "y_val_pred": y_val_pred,
     }
 
 
@@ -74,29 +69,25 @@ def plot_learning_curve(
     max_iter=1000,
     cv=5,
     train_sizes=np.linspace(0.1, 1.0, 5),
-    show_plot=True
+    show_plot=True,
 ):
-    pipeline = Pipeline([
-        ("tfidf", TfidfVectorizer(
-            analyzer="char",
-            ngram_range=ngram_range,
-            lowercase=True,
-            max_features=50000
-        )),
-        ("clf", LogisticRegression(
-            max_iter=max_iter,
-            random_state=42
-        ))
-    ])
+    pipeline = Pipeline(
+        [
+            (
+                "tfidf",
+                TfidfVectorizer(
+                    analyzer="char",
+                    ngram_range=ngram_range,
+                    lowercase=True,
+                    max_features=50000,
+                ),
+            ),
+            ("clf", LogisticRegression(max_iter=max_iter, random_state=42)),
+        ]
+    )
 
     train_sizes, train_scores, val_scores = learning_curve(
-        pipeline,
-        X,
-        y,
-        cv=cv,
-        scoring="accuracy",
-        train_sizes=train_sizes,
-        n_jobs=None
+        pipeline, X, y, cv=cv, scoring="accuracy", train_sizes=train_sizes, n_jobs=None
     )
 
     train_scores_mean = train_scores.mean(axis=1)
@@ -114,13 +105,13 @@ def plot_learning_curve(
             train_sizes,
             train_scores_mean - train_scores_std,
             train_scores_mean + train_scores_std,
-            alpha=0.2
+            alpha=0.2,
         )
         plt.fill_between(
             train_sizes,
             val_scores_mean - val_scores_std,
             val_scores_mean + val_scores_std,
-            alpha=0.2
+            alpha=0.2,
         )
 
         plt.title("Learning Curve - N-gram TF-IDF + Logistic Regression")
@@ -136,7 +127,7 @@ def plot_learning_curve(
         "train_scores_mean": train_scores_mean,
         "train_scores_std": train_scores_std,
         "val_scores_mean": val_scores_mean,
-        "val_scores_std": val_scores_std
+        "val_scores_std": val_scores_std,
     }
 
 

@@ -5,5 +5,6 @@ datasets
 matplotlib
 jupyter
 notebook
-transformers
-torch
+transformers>=4.30.0
+torch>=2.0.0
+accelerate>=0.20.0
