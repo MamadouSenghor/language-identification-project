@@ -4,6 +4,7 @@ data/raw/*
 
 # Modèles entraînés (trop lourds pour GitHub — sauvegarder sur Drive)
 models/mbert_finetuned/
+models/mbert_finetuned.zip 
 models/checkpoints/
 *.zip
 *.bin
