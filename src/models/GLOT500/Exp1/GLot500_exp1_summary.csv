@@ -1,0 +1,2 @@
+model,extra_tag,n_langs,n_per_lang,max_chars,accuracy,f1_macro,n_train,n_test,elapsed_s
+GLot500,baseline_propre,235,500,100,94.35,94.38,117500,117500,4813.6
