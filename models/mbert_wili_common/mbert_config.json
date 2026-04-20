@@ -1,0 +1,41 @@
+{
+  "label2id": {
+    "amh": 0,
+    "ara": 1,
+    "deu": 2,
+    "eng": 3,
+    "fra": 4,
+    "hau": 5,
+    "hin": 6,
+    "ibo": 7,
+    "kin": 8,
+    "oro": 9,
+    "por": 10,
+    "rus": 11,
+    "spa": 12,
+    "swa": 13,
+    "tur": 14,
+    "yor": 15
+  },
+  "id2label": {
+    "0": "amh",
+    "1": "ara",
+    "2": "deu",
+    "3": "eng",
+    "4": "fra",
+    "5": "hau",
+    "6": "hin",
+    "7": "ibo",
+    "8": "kin",
+    "9": "oro",
+    "10": "por",
+    "11": "rus",
+    "12": "spa",
+    "13": "swa",
+    "14": "tur",
+    "15": "yor"
+  },
+  "max_length": 128,
+  "batch_size": 32,
+  "num_labels": 16
+}
