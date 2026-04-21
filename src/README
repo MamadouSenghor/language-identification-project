@@ -1,0 +1,76 @@
+# FastText Language Identification
+
+##  Description
+
+Ce projet évalue le modèle **FastText** pour la tâche de **détection automatique de la langue (Language Identification)** dans plusieurs scénarios réalistes :
+
+- données propres
+- données bruitées
+- contexte low-resource
+- changement de domaine (cross-domain)
+
+L’objectif est d’analyser la **robustesse et les limites du modèle**.
+
+---
+
+## Données
+
+- **WiLI** : textes propres (Wikipedia)
+- **AfriSenti** : tweets (bruités, langues africaines)
+
+---
+
+##  Modèle
+
+**FastText (Facebook AI)**  
+→ basé sur des **n-grammes de caractères**  
+→ rapide mais sensible au contexte et au domaine
+
+---
+
+## Expériences
+
+### Expérience 1 — Baseline (données propres)
+- Train : WiLI  
+- Test : WiLI  
+- Objectif : mesurer la performance en conditions idéales  
+
+---
+
+###  Expérience 2 — Robustesse au bruit
+- Train : WiLI (propre)  
+- Test : WiLI (bruité)  
+- Bruit : 5%, 10%, 20%, 30%  
+- Objectif : tester la sensibilité aux erreurs de caractères  
+
+
+
+---
+
+### Expérience 3 — Low-resource
+- Train/Test : AfriSenti  
+- Facteurs étudiés :
+  - nombre d’exemples par langue
+  - nombre de langues
+  - longueur des textes  
+- Objectif : simuler un manque de données  
+
+
+---
+
+### Expérience 4 — Cross-domain
+- Train : WiLI  
+- Test : AfriSenti  
+- Pas de réentraînement  
+- Objectif : tester la généralisation hors domaine  
+
+
+---
+
+## Exécution
+
+```bash
+python3 src/experiment_1_fasttext.py
+python3 src/experiment_2_fasttext.ipynb
+python3 src/experiment_3_fasttext.ipynb
+python3 src/experiment_4_fasttext.ipynb

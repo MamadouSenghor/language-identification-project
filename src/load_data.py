@@ -5,7 +5,8 @@ from datasets import load_dataset
 from preprocess import preprocess_dataframe
 
 
-LANGUAGES_TO_KEEP = ["fra", "eng", "spa", "deu"]
+#LANGUAGES_TO_KEEP = ["fra", "eng", "spa", "deu"]
+LANGUAGES_TO_KEEP = ['cdo', 'glk', 'jam', 'lug', 'san', 'rue', 'wol', 'new', 'mwl', 'bre', 'ara', 'hye', 'xmf', 'ext', 'cor', 'yor', 'div', 'asm', 'lat', 'cym', 'hif', 'ace', 'kbd', 'tgk', 'rus', 'nso', 'mya', 'msa', 'ava', 'cbk', 'urd', 'deu', 'swa', 'pus', 'bxr', 'udm', 'csb', 'yid', 'vro', 'por', 'pdc', 'eng', 'tha', 'hat', 'lmo', 'pag', 'jav', 'chv', 'nan', 'sco', 'kat', 'bho', 'bos', 'kok', 'oss', 'mri', 'fry', 'cat', 'azb', 'kin', 'hin', 'sna', 'dan', 'egl', 'mkd', 'ron', 'bul', 'hrv', 'som', 'pam', 'nav', 'ksh', 'nci', 'khm', 'sgs', 'srn', 'bar', 'cos', 'ckb', 'pfl', 'arz', 'roa-tara', 'fra', 'mai', 'zh-yue', 'guj', 'fin', 'kir', 'vol', 'hau', 'afr', 'uig', 'lao', 'swe', 'slv', 'kor', 'szl', 'srp', 'dty', 'nrm']
 
 
 def load_wili():

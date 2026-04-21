@@ -1,1 +1,33 @@
 src/models/lid.176.bin
+# Data
+data/processed
+*.csv
+
+# Models
+*.bin
+*.pt
+*.pth
+
+# Artifacts / outputs
+artifacts/
+results/
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+src/data/
+src/artifacts/
+*.bin
+*.csv
