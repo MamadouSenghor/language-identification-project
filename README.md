@@ -215,7 +215,7 @@ Tous les expériences sont exécutées via des **notebooks Jupyter** dédiés. C
 | Notebook | Description | Données | Objectif |
 |----------|-------------|---------|----------|
 | `01_explore_data.ipynb` | Exploration des données | WiLI-2018 + AFRI | Analyse descriptive et visualisation |
-| `02_baseline_wili.ipynb` | Baseline référence | WiLI-2018 (4 langues) | TF-IDF + Régression logistique |
+| `02_baseline_wili.ipynb` | Baseline référence | WiLI-2018 (20 langues) | TF-IDF + Régression logistique |
 | `03_baseline_wili_noise.ipynb` | Robustesse au bruit | WiLI-2018 + bruit synthétique | Évaluer l'impact du bruit |
 | `03_in_domain_social.ipynb` | Domaine social | AFRI (textes réseaux sociaux) | Performance sur données hors-domaine |
 | `04_low_resource.ipynb` | Basse ressource | WiLI-2018 (10-500 exemples) | Apprentissage avec données limitées |
