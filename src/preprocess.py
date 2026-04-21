@@ -8,11 +8,16 @@ def clean_text(text):
     text = str(text)
     text = text.strip()
     text = " ".join(text.split())
-
     return text
 
 
-def preprocess_dataframe(df, text_column="text", label_column="label"):
+def truncate_text(text, max_chars=None):
+    if max_chars is None:
+        return text
+    return text[:max_chars]
+
+
+def preprocess_dataframe(df, text_column="text", label_column="label", max_chars=None):
     required_cols = {text_column, label_column}
     if not required_cols.issubset(df.columns):
         raise ValueError(
@@ -22,6 +27,7 @@ def preprocess_dataframe(df, text_column="text", label_column="label"):
     df = df.copy()
 
     df[text_column] = df[text_column].apply(clean_text)
+    df[text_column] = df[text_column].apply(lambda x: truncate_text(x, max_chars=max_chars))
     df[label_column] = df[label_column].astype(str)
 
     df = df.dropna(subset=[text_column, label_column])
@@ -30,8 +36,24 @@ def preprocess_dataframe(df, text_column="text", label_column="label"):
     return df
 
 
-def preprocess_train_test(train_df, test_df, text_column="text", label_column="label"):
-    train_df = preprocess_dataframe(train_df, text_column=text_column, label_column=label_column)
-    test_df = preprocess_dataframe(test_df, text_column=text_column, label_column=label_column)
+def preprocess_train_test(
+    train_df,
+    test_df,
+    text_column="text",
+    label_column="label",
+    max_chars=None
+):
+    train_df = preprocess_dataframe(
+        train_df,
+        text_column=text_column,
+        label_column=label_column,
+        max_chars=max_chars
+    )
+    test_df = preprocess_dataframe(
+        test_df,
+        text_column=text_column,
+        label_column=label_column,
+        max_chars=max_chars
+    )
 
     return train_df, test_df

@@ -105,6 +105,20 @@ Linux / Mac
 source venv/bin/activate
 4. Installer les dépendances
 pip install -r requirements.txt
+
+Google Colab
+1. Ouvrir Google Colab.
+2. Charger le notebook `notebooks/colab_setup.ipynb` depuis le dépôt GitHub ou depuis ce projet.
+3. Exécuter les cellules dans l'ordre.
+
+Si vous préférez préparer manuellement l'environnement Colab, utilisez :
+
+```bash
+!git clone https://github.com/MamadouSenghor/language-identification-project.git
+%cd language-identification-project
+!pip install -r requirements.txt
+```
+
 Préparation des données
 
 Le script suivant télécharge et prépare le dataset WiLI :

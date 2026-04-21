@@ -1,0 +1,31 @@
+{
+  "experiment": "exp4_cross_domain",
+  "model_name": "baseline_tfidf_lr",
+  "train_dataset": "WiLI",
+  "test_dataset": "AfriSenti",
+  "n_train_samples": 10000,
+  "n_test_samples": 30211,
+  "n_target_languages": 12,
+  "target_languages": [
+    "amh",
+    "arq",
+    "ary",
+    "hau",
+    "ibo",
+    "kin",
+    "pcm",
+    "por",
+    "swa",
+    "tso",
+    "twi",
+    "yor"
+  ],
+  "accuracy": 0.6290755023004866,
+  "macro_precision": 0.4429017033322778,
+  "macro_recall": 0.5395646139947519,
+  "macro_f1": 0.4789227688704601,
+  "weighted_precision": 0.559844263937238,
+  "weighted_recall": 0.6290755023004866,
+  "weighted_f1": 0.586002841728868,
+  "outside_rate": 0.19062593095230215
+}

@@ -1,0 +1,12 @@
+{
+  "experiment": "exp4_in_domain_social",
+  "train_dataset": "AfriSenti",
+  "test_dataset": "AfriSenti",
+  "n_train_samples": 76617,
+  "n_test_samples": 30211,
+  "n_languages": 12,
+  "accuracy": 0.9620998973883684,
+  "macro_precision": 0.961975221021616,
+  "macro_recall": 0.9458701341312749,
+  "macro_f1": 0.9527502344724681
+}

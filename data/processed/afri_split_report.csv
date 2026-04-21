@@ -1,0 +1,15 @@
+lang,status,splits,error
+amh,ok,"train,validation,test",
+hau,ok,"train,validation,test",
+ibo,ok,"train,validation,test",
+arq,ok,"train,validation,test",
+ary,ok,"train,validation,test",
+yor,ok,"train,validation,test",
+por,ok,"train,validation,test",
+twi,ok,"train,validation,test",
+tso,ok,"train,validation,test",
+tir,failed,,"ValueError: Instruction ""train"" corresponds to no data!"
+orm,failed,,"ValueError: Instruction ""train"" corresponds to no data!"
+pcm,ok,"train,validation,test",
+kin,ok,"train,validation,test",
+swa,ok,"train,validation,test",

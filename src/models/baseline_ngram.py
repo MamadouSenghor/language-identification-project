@@ -3,14 +3,25 @@ from sklearn.linear_model import LogisticRegression
 
 
 class NgramLanguageIdentifier:
-    def __init__(self, ngram_range=(3, 5), max_iter=1000, max_features=50000):
+    def __init__(
+        self,
+        ngram_range=(3, 5),
+        max_iter=1000,
+        max_features=50000,
+        random_state=42,
+        C=1.0,
+    ):
         self.vectorizer = TfidfVectorizer(
             analyzer="char",
             ngram_range=ngram_range,
             lowercase=True,
             max_features=max_features
         )
-        self.model = LogisticRegression(max_iter=max_iter)
+        self.model = LogisticRegression(
+            max_iter=max_iter,
+            random_state=random_state,
+            C=C
+        )
 
     def train(self, texts, labels):
         if len(texts) == 0:

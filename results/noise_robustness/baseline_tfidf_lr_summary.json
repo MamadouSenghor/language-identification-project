@@ -1,0 +1,51 @@
+{
+  "experiment": "exp_noise_robustness",
+  "train_dataset": "WiLI",
+  "test_dataset": "WiLI_noisy",
+  "n_languages": 20,
+  "n_train_per_label": null,
+  "n_test_per_label": null,
+  "max_chars": null,
+  "results_per_noise": [
+    {
+      "noise_type": "combined",
+      "noise_rate": 0.05,
+      "accuracy": 0.9649,
+      "macro_precision": 0.9705083217614716,
+      "macro_recall": 0.9648999999999999,
+      "macro_f1": 0.9661836484269362
+    },
+    {
+      "noise_type": "combined",
+      "noise_rate": 0.1,
+      "accuracy": 0.9623,
+      "macro_precision": 0.9679867940819467,
+      "macro_recall": 0.9622999999999997,
+      "macro_f1": 0.9635736300676225
+    },
+    {
+      "noise_type": "combined",
+      "noise_rate": 0.2,
+      "accuracy": 0.9566,
+      "macro_precision": 0.9621539684684945,
+      "macro_recall": 0.9566000000000001,
+      "macro_f1": 0.9578942384646517
+    },
+    {
+      "noise_type": "combined",
+      "noise_rate": 0.3,
+      "accuracy": 0.9423,
+      "macro_precision": 0.9481664780968917,
+      "macro_recall": 0.9423,
+      "macro_f1": 0.9435368855720718
+    },
+    {
+      "noise_type": "combined",
+      "noise_rate": 0.5,
+      "accuracy": 0.8836,
+      "macro_precision": 0.893582556977081,
+      "macro_recall": 0.8836,
+      "macro_f1": 0.8849319440401692
+    }
+  ]
+}
